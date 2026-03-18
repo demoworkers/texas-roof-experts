@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Texas Roof Experts | Free Instant Roofing Estimate – Garland, TX</title>
+  <meta name="description" content="Get an instant roofing estimate in 60 seconds. Licensed & insured roofing contractors serving Garland, Frisco, Allen, Rockwall and all of DFW. Call (312) 714-5694." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #0f1f3d;
+      --navy-light: #1a3260;
+      --orange: #f97316;
+      --orange-dark: #ea6c09;
+      --orange-light: #fff7ed;
+      --slate: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --bg: #f8fafc;
+      --white: #ffffff;
+      --green: #16a34a;
+      --radius: 12px;
+      --shadow: 0 4px 24px rgba(0,0,0,.10);
+      --shadow-lg: 0 8px 48px rgba(0,0,0,.15);
+    }
+
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; color: var(--slate); background: var(--white); line-height: 1.6; }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(15,31,61,.96); backdrop-filter: blur(12px);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 5vw; height: 68px; border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .nav-logo { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 1.15rem; color: var(--white); text-decoration: none; letter-spacing: -.3px; }
+    .nav-logo span { color: var(--orange); }
+    .nav-links { display: flex; align-items: center; gap: 32px; }
+    .nav-links a { color: rgba(255,255,255,.8); text-decoration: none; font-size: .9rem; font-weight: 500; transition: color .2s; }
+    .nav-links a:hover { color: var(--white); }
+    .nav-phone { color: var(--orange) !important; font-weight: 700 !important; font-size: .95rem !important; }
+    .btn-nav {
+      background: var(--orange); color: var(--white) !important; padding: 9px 20px;
+      border-radius: 8px; font-weight: 700 !important; font-size: .88rem !important;
+      transition: background .2s, transform .15s !important;
+    }
+    .btn-nav:hover { background: var(--orange-dark) !important; transform: translateY(-1px); }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+    .hamburger span { width: 24px; height: 2px; background: var(--white); border-radius: 2px; transition: .3s; }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh; background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 60%, #0e2a50 100%);
+      display: flex; align-items: center; padding: 100px 5vw 60px;
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: ''; position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.025'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .hero-content { max-width: 600px; position: relative; z-index: 1; }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(249,115,22,.15); border: 1px solid rgba(249,115,22,.35);
+      color: #fba96e; font-size: .82rem; font-weight: 600; padding: 6px 14px;
+      border-radius: 999px; margin-bottom: 24px; letter-spacing: .5px; text-transform: uppercase;
+    }
+    .hero h1 {
+      font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: clamp(2.2rem, 5vw, 3.4rem);
+      color: var(--white); line-height: 1.1; margin-bottom: 20px; letter-spacing: -1px;
+    }
+    .hero h1 span { color: var(--orange); }
+    .hero p { color: rgba(255,255,255,.75); font-size: 1.1rem; margin-bottom: 36px; max-width: 520px; }
+    .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 44px; }
+    .btn-primary {
+      background: var(--orange); color: var(--white); padding: 16px 32px; border-radius: 10px;
+      font-weight: 700; font-size: 1rem; text-decoration: none; display: inline-flex; align-items: center;
+      gap: 8px; transition: background .2s, transform .15s, box-shadow .2s;
+      box-shadow: 0 4px 20px rgba(249,115,22,.4);
+    }
+    .btn-primary:hover { background: var(--orange-dark); transform: translateY(-2px); box-shadow: 0 6px 28px rgba(249,115,22,.5); }
+    .btn-secondary {
+      background: rgba(255,255,255,.1); color: var(--white); padding: 16px 28px; border-radius: 10px;
+      font-weight: 600; font-size: 1rem; text-decoration: none; display: inline-flex; align-items: center;
+      gap: 8px; border: 1px solid rgba(255,255,255,.2); transition: background .2s, transform .15s;
+    }
+    .btn-secondary:hover { background: rgba(255,255,255,.18); transform: translateY(-2px); }
+    .hero-stats { display: flex; gap: 36px; flex-wrap: wrap; }
+    .stat { color: var(--white); }
+    .stat-num { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 1.9rem; color: var(--orange); display: block; line-height: 1; }
+    .stat-label { font-size: .8rem; color: rgba(255,255,255,.6); text-transform: uppercase; letter-spacing: .5px; }
+
+    /* ── TRUST BAR ── */
+    .trust-bar {
+      background: var(--white); border-bottom: 1px solid var(--border);
+      padding: 18px 5vw; display: flex; align-items: center; justify-content: center;
+      gap: clamp(20px, 4vw, 60px); flex-wrap: wrap;
+    }
+    .trust-item { display: flex; align-items: center; gap: 8px; font-size: .88rem; font-weight: 600; color: var(--slate); }
+    .trust-icon { font-size: 1.2rem; }
+
+    /* ── SECTION COMMON ── */
+    section { padding: 80px 5vw; }
+    .section-label { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: var(--orange); margin-bottom: 10px; }
+    .section-title { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: clamp(1.8rem, 3.5vw, 2.5rem); color: var(--navy); line-height: 1.15; letter-spacing: -.5px; }
+    .section-sub { color: var(--muted); font-size: 1.05rem; margin-top: 12px; max-width: 560px; }
+
+    /* ── CALCULATOR ── */
+    #calculator { background: var(--bg); }
+    .calc-wrapper { max-width: 860px; margin: 0 auto; }
+    .calc-header { text-align: center; margin-bottom: 48px; }
+    .calc-header .section-sub { margin: 12px auto 0; }
+
+    .calc-card {
+      background: var(--white); border-radius: 20px; box-shadow: var(--shadow-lg);
+      overflow: hidden; border: 1px solid var(--border);
+    }
+    .calc-progress {
+      background: var(--navy); padding: 20px 32px;
+      display: flex; align-items: center; gap: 0;
+    }
+    .calc-step-indicator {
+      display: flex; align-items: center; flex: 1; gap: 0;
+    }
+    .step-dot {
+      width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: .85rem; transition: .3s; flex-shrink: 0;
+      background: rgba(255,255,255,.15); color: rgba(255,255,255,.5);
+    }
+    .step-dot.active { background: var(--orange); color: var(--white); }
+    .step-dot.done { background: var(--green); color: var(--white); }
+    .step-line { flex: 1; height: 2px; background: rgba(255,255,255,.15); margin: 0 8px; }
+    .step-line.done { background: var(--green); }
+    .step-label { color: rgba(255,255,255,.6); font-size: .78rem; margin-left: 16px; font-weight: 600; white-space: nowrap; }
+    .step-label span { color: var(--white); font-weight: 700; font-size: .88rem; }
+
+    .calc-body { padding: 36px 40px; }
+    .calc-step { display: none; }
+    .calc-step.active { display: block; animation: fadeIn .3s ease; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+    .calc-step h3 { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.4rem; color: var(--navy); margin-bottom: 6px; }
+    .calc-step .step-desc { color: var(--muted); font-size: .92rem; margin-bottom: 28px; }
+
+    /* Type selector */
+    .type-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 32px; }
+    .type-card {
+      border: 2px solid var(--border); border-radius: var(--radius); padding: 20px; cursor: pointer;
+      transition: border-color .2s, box-shadow .2s, transform .15s; text-align: center;
+      background: var(--white);
+    }
+    .type-card:hover { border-color: var(--orange); transform: translateY(-2px); }
+    .type-card.selected { border-color: var(--orange); background: var(--orange-light); box-shadow: 0 0 0 3px rgba(249,115,22,.15); }
+    .type-card input[type=radio] { display: none; }
+    .type-icon { font-size: 2.4rem; display: block; margin-bottom: 10px; }
+    .type-card h4 { font-weight: 700; color: var(--navy); font-size: 1.05rem; margin-bottom: 4px; }
+    .type-card p { font-size: .82rem; color: var(--muted); }
+
+    /* Inputs */
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 20px; }
+    .form-group { margin-bottom: 20px; }
+    .form-group label { display: block; font-weight: 600; font-size: .88rem; color: var(--navy); margin-bottom: 8px; }
+    .form-group label span { color: var(--muted); font-weight: 400; font-size: .82rem; }
+    .form-control {
+      width: 100%; padding: 12px 16px; border: 2px solid var(--border); border-radius: 10px;
+      font-size: 1rem; font-family: 'Inter', sans-serif; color: var(--navy); background: var(--white);
+      transition: border-color .2s, box-shadow .2s; outline: none; appearance: none;
+    }
+    .form-control:focus { border-color: var(--orange); box-shadow: 0 0 0 3px rgba(249,115,22,.12); }
+    .input-icon-wrap { position: relative; }
+    .input-icon-wrap .form-control { padding-left: 44px; }
+    .input-icon { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--muted); font-size: 1rem; pointer-events: none; }
+
+    /* Pitch visual */
+    .pitch-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; margin-bottom: 24px; }
+    .pitch-card {
+      border: 2px solid var(--border); border-radius: 10px; padding: 16px 10px; cursor: pointer;
+      transition: .2s; text-align: center; background: var(--white);
+    }
+    .pitch-card:hover { border-color: var(--orange); }
+    .pitch-card.selected { border-color: var(--orange); background: var(--orange-light); }
+    .pitch-card input[type=radio] { display: none; }
+    .pitch-svg { margin: 0 auto 8px; }
+    .pitch-card h5 { font-weight: 700; font-size: .9rem; color: var(--navy); margin-bottom: 2px; }
+    .pitch-card small { font-size: .75rem; color: var(--muted); }
+
+    /* Material */
+    .material-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; margin-bottom: 24px; }
+    .material-card {
+      border: 2px solid var(--border); border-radius: 10px; padding: 16px 12px; cursor: pointer;
+      transition: .2s; text-align: center; background: var(--white);
+    }
+    .material-card:hover { border-color: var(--orange); }
+    .material-card.selected { border-color: var(--orange); background: var(--orange-light); }
+    .material-card input[type=radio] { display: none; }
+    .material-icon { font-size: 2rem; margin-bottom: 6px; display: block; }
+    .material-card h5 { font-weight: 700; font-size: .88rem; color: var(--navy); margin-bottom: 2px; }
+    .material-card small { font-size: .75rem; color: var(--muted); }
+    .material-badge {
+      display: inline-block; font-size: .68rem; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+      margin-top: 6px; text-transform: uppercase; letter-spacing: .5px;
+    }
+    .badge-popular { background: #fef3c7; color: #92400e; }
+    .badge-premium { background: #ede9fe; color: #5b21b6; }
+
+    /* Addons */
+    .addons-grid { display: grid; gap: 10px; margin-bottom: 24px; }
+    .addon-item {
+      display: flex; align-items: center; gap: 14px; padding: 14px 16px;
+      border: 2px solid var(--border); border-radius: 10px; cursor: pointer; transition: .2s;
+    }
+    .addon-item:hover { border-color: var(--orange); }
+    .addon-item.selected { border-color: var(--orange); background: var(--orange-light); }
+    .addon-item input[type=checkbox] { display: none; }
+    .addon-check {
+      width: 22px; height: 22px; border-radius: 6px; border: 2px solid var(--border); flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center; transition: .2s; background: var(--white);
+    }
+    .addon-item.selected .addon-check { background: var(--orange); border-color: var(--orange); }
+    .addon-check::after { content: '✓'; font-size: .8rem; color: var(--white); font-weight: 700; opacity: 0; transition: .15s; }
+    .addon-item.selected .addon-check::after { opacity: 1; }
+    .addon-info { flex: 1; }
+    .addon-info h5 { font-weight: 600; font-size: .92rem; color: var(--navy); margin-bottom: 2px; }
+    .addon-info p { font-size: .8rem; color: var(--muted); }
+    .addon-price { font-weight: 700; color: var(--orange); font-size: .92rem; white-space: nowrap; }
+
+    /* Repair-specific */
+    .damage-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; margin-bottom: 24px; }
+    .damage-card {
+      border: 2px solid var(--border); border-radius: 10px; padding: 18px 12px; cursor: pointer;
+      transition: .2s; text-align: center; background: var(--white);
+    }
+    .damage-card:hover { border-color: var(--orange); }
+    .damage-card.selected { border-color: var(--orange); background: var(--orange-light); }
+    .damage-card input[type=radio] { display: none; }
+    .damage-icon { font-size: 2.2rem; display: block; margin-bottom: 8px; }
+    .damage-card h5 { font-weight: 700; font-size: .9rem; color: var(--navy); margin-bottom: 4px; }
+    .damage-card small { font-size: .78rem; color: var(--muted); }
+
+    /* Estimate preview bar */
+    .estimate-bar {
+      background: var(--navy); border-radius: 12px; padding: 16px 24px;
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+      margin-top: 28px;
+    }
+    .estimate-bar-label { color: rgba(255,255,255,.7); font-size: .85rem; font-weight: 500; }
+    .estimate-bar-price { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 1.8rem; color: var(--orange); }
+    .estimate-bar-note { font-size: .75rem; color: rgba(255,255,255,.5); }
+
+    /* Contact step */
+    .contact-step { max-width: 540px; margin: 0 auto; }
+    .contact-step .privacy-note { font-size: .78rem; color: var(--muted); margin-top: 8px; display: flex; align-items: center; gap: 6px; }
+
+    /* Result step */
+    .result-step { text-align: center; }
+    .result-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: #dcfce7; color: var(--green); font-weight: 700; font-size: .88rem;
+      padding: 8px 18px; border-radius: 999px; margin-bottom: 20px;
+    }
+    .result-price-card {
+      background: linear-gradient(135deg, var(--navy), var(--navy-light));
+      border-radius: 16px; padding: 36px 32px; margin: 24px 0; display: inline-block; width: 100%;
+      max-width: 440px;
+    }
+    .result-price-label { color: rgba(255,255,255,.7); font-size: .9rem; margin-bottom: 8px; }
+    .result-price-range { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 2.6rem; color: var(--white); line-height: 1.1; margin-bottom: 6px; }
+    .result-price-range span { color: var(--orange); }
+    .result-price-note { color: rgba(255,255,255,.5); font-size: .8rem; }
+    .result-details { display: flex; flex-direction: column; gap: 8px; margin: 20px 0; text-align: left; max-width: 400px; margin-left: auto; margin-right: auto; }
+    .result-detail-row { display: flex; justify-content: space-between; padding: 10px 14px; border-radius: 8px; font-size: .9rem; }
+    .result-detail-row:nth-child(odd) { background: var(--bg); }
+    .result-detail-row span:first-child { color: var(--muted); }
+    .result-detail-row span:last-child { font-weight: 600; color: var(--navy); }
+    .result-ctas { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 28px; }
+    .btn-call { background: var(--navy); color: var(--white); padding: 15px 28px; border-radius: 10px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: .2s; }
+    .btn-call:hover { background: var(--navy-light); transform: translateY(-2px); }
+
+    /* Nav buttons */
+    .calc-nav { display: flex; align-items: center; justify-content: space-between; margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border); }
+    .btn-back { background: none; border: 2px solid var(--border); color: var(--slate); padding: 12px 24px; border-radius: 10px; font-weight: 600; cursor: pointer; font-family: 'Inter', sans-serif; font-size: .95rem; transition: .2s; }
+    .btn-back:hover { border-color: var(--navy); color: var(--navy); }
+    .btn-next {
+      background: var(--orange); color: var(--white); padding: 14px 32px; border-radius: 10px;
+      font-weight: 700; font-size: 1rem; border: none; cursor: pointer; font-family: 'Inter', sans-serif;
+      display: flex; align-items: center; gap: 8px; transition: background .2s, transform .15s, box-shadow .2s;
+      box-shadow: 0 4px 16px rgba(249,115,22,.35);
+    }
+    .btn-next:hover { background: var(--orange-dark); transform: translateY(-1px); }
+    .btn-next:disabled { background: #cbd5e1; box-shadow: none; cursor: not-allowed; transform: none; }
+
+    /* ── WHY US ── */
+    #why { background: var(--white); }
+    .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px; margin-top: 48px; }
+    .why-card { padding: 28px; border-radius: 16px; border: 1px solid var(--border); transition: box-shadow .2s, transform .2s; }
+    .why-card:hover { box-shadow: var(--shadow); transform: translateY(-4px); }
+    .why-icon { width: 52px; height: 52px; background: var(--orange-light); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 16px; }
+    .why-card h4 { font-weight: 700; font-size: 1.05rem; color: var(--navy); margin-bottom: 8px; }
+    .why-card p { font-size: .9rem; color: var(--muted); line-height: 1.6; }
+
+    /* ── SERVICES ── */
+    #services { background: var(--bg); }
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px; margin-top: 48px; }
+    .service-card {
+      background: var(--white); border-radius: 16px; overflow: hidden;
+      border: 1px solid var(--border); transition: box-shadow .2s, transform .2s;
+    }
+    .service-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-4px); }
+    .service-img {
+      height: 180px; display: flex; align-items: center; justify-content: center;
+      font-size: 4rem;
+    }
+    .service-img-install { background: linear-gradient(135deg, #0f1f3d, #1a3260); }
+    .service-img-repair { background: linear-gradient(135deg, #7c3aed, #4f46e5); }
+    .service-img-storm { background: linear-gradient(135deg, #0891b2, #0e7490); }
+    .service-body { padding: 24px; }
+    .service-body h3 { font-weight: 800; font-size: 1.15rem; color: var(--navy); margin-bottom: 10px; font-family: 'Montserrat', sans-serif; }
+    .service-body p { font-size: .9rem; color: var(--muted); margin-bottom: 16px; }
+    .service-link { color: var(--orange); font-weight: 600; font-size: .9rem; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; transition: gap .15s; }
+    .service-link:hover { gap: 10px; }
+
+    /* ── AREAS ── */
+    #areas { background: var(--navy); }
+    #areas .section-label { color: #fba96e; }
+    #areas .section-title { color: var(--white); }
+    #areas .section-sub { color: rgba(255,255,255,.6); }
+    .areas-grid { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+    .area-tag {
+      background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.12);
+      color: rgba(255,255,255,.85); padding: 8px 18px; border-radius: 999px;
+      font-size: .88rem; font-weight: 500; transition: .2s;
+    }
+    .area-tag:hover { background: rgba(249,115,22,.2); border-color: rgba(249,115,22,.4); color: var(--white); }
+
+    /* ── FAQ ── */
+    #faq { background: var(--white); }
+    .faq-wrapper { max-width: 740px; margin: 48px auto 0; }
+    .faq-item { border-bottom: 1px solid var(--border); }
+    .faq-question {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 20px 0; cursor: pointer; font-weight: 600; color: var(--navy); font-size: .98rem;
+      transition: color .2s;
+    }
+    .faq-question:hover { color: var(--orange); }
+    .faq-icon { font-size: 1.2rem; font-weight: 700; color: var(--orange); transition: transform .25s; flex-shrink: 0; margin-left: 16px; }
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height .3s ease, padding .3s; color: var(--muted); font-size: .92rem; line-height: 1.7; }
+    .faq-item.open .faq-answer { max-height: 200px; padding-bottom: 18px; }
+
+    /* ── CTA BANNER ── */
+    .cta-banner {
+      background: linear-gradient(135deg, var(--orange) 0%, #f97316 50%, #ea580c 100%);
+      padding: 72px 5vw; text-align: center;
+    }
+    .cta-banner h2 { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: clamp(1.8rem, 3.5vw, 2.6rem); color: var(--white); margin-bottom: 14px; letter-spacing: -.5px; }
+    .cta-banner p { color: rgba(255,255,255,.85); font-size: 1.1rem; margin-bottom: 32px; }
+    .cta-banner-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .btn-white { background: var(--white); color: var(--orange); padding: 16px 32px; border-radius: 10px; font-weight: 700; font-size: 1rem; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: .2s; box-shadow: 0 4px 20px rgba(0,0,0,.2); }
+    .btn-white:hover { background: #fff7ed; transform: translateY(-2px); }
+    .btn-outline-white { background: transparent; color: var(--white); padding: 15px 28px; border-radius: 10px; font-weight: 600; font-size: 1rem; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; border: 2px solid rgba(255,255,255,.5); transition: .2s; }
+    .btn-outline-white:hover { border-color: var(--white); background: rgba(255,255,255,.1); transform: translateY(-2px); }
+
+    /* ── FOOTER ── */
+    footer { background: #080f1e; padding: 56px 5vw 28px; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px; margin-bottom: 40px; }
+    .footer-brand .nav-logo { font-size: 1.3rem; display: inline-block; margin-bottom: 14px; }
+    .footer-brand p { color: rgba(255,255,255,.5); font-size: .88rem; line-height: 1.7; max-width: 300px; }
+    .footer-col h4 { color: var(--white); font-weight: 700; font-size: .9rem; margin-bottom: 16px; letter-spacing: .5px; text-transform: uppercase; }
+    .footer-col a { display: block; color: rgba(255,255,255,.5); text-decoration: none; font-size: .88rem; margin-bottom: 10px; transition: color .2s; }
+    .footer-col a:hover { color: var(--orange); }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,.08); padding-top: 24px; display: flex; align-items: center; justify-content: space-between; flex-wrap: gap; }
+    .footer-bottom p { color: rgba(255,255,255,.35); font-size: .82rem; }
+
+    /* ── STICKY PHONE BAR (mobile) ── */
+    .sticky-phone {
+      display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 99;
+      background: var(--orange); padding: 14px 20px;
+      text-align: center; text-decoration: none; color: var(--white);
+      font-weight: 700; font-size: 1.05rem; gap: 10px; align-items: center; justify-content: center;
+      box-shadow: 0 -4px 20px rgba(0,0,0,.2);
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .nav-links.open { display: flex; flex-direction: column; position: fixed; top: 68px; left: 0; right: 0; background: var(--navy); padding: 24px 5vw; gap: 20px; border-bottom: 1px solid rgba(255,255,255,.1); }
+      .hero { padding: 100px 5vw 80px; text-align: center; }
+      .hero p, .hero-stats { justify-content: center; }
+      .hero-ctas { justify-content: center; }
+      .hero-stats { gap: 24px; }
+      .type-grid { grid-template-columns: 1fr 1fr; }
+      .material-grid, .damage-grid { grid-template-columns: 1fr 1fr; }
+      .pitch-grid { grid-template-columns: repeat(3,1fr); }
+      .form-row { grid-template-columns: 1fr; }
+      .calc-body { padding: 24px 20px; }
+      .result-ctas { flex-direction: column; align-items: center; }
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .footer-bottom { flex-direction: column; gap: 8px; text-align: center; }
+      .sticky-phone { display: flex; }
+      body { padding-bottom: 60px; }
+      .estimate-bar { flex-direction: column; text-align: center; }
+      .step-label { display: none; }
+    }
+
+    @media (max-width: 480px) {
+      .type-grid { grid-template-columns: 1fr; }
+      .material-grid, .damage-grid, .pitch-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav>
+  <a href="#" class="nav-logo">Texas Roof <span>Experts</span></a>
+  <div class="nav-links" id="navLinks">
+    <a href="#calculator">Get Estimate</a>
+    <a href="#services">Services</a>
+    <a href="#why">Why Us</a>
+    <a href="#faq">FAQ</a>
+    <a href="tel:3127145694" class="nav-phone">☎ (312) 714-5694</a>
+    <a href="#calculator" class="btn-nav">Free Quote</a>
+  </div>
+  <div class="hamburger" id="hamburger" onclick="toggleNav()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ── HERO ── -->
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <div class="hero-badge">⭐ DFW's Trusted Roofing Experts</div>
+    <h1>Get Your <span>Instant</span><br>Roof Estimate<br>in 60 Seconds</h1>
+    <p>No sales pressure. No surprise fees. Just an honest price for your roof — delivered instantly by our smart calculator.</p>
+    <div class="hero-ctas">
+      <a href="#calculator" class="btn-primary">
+        🧮 Calculate My Price
+      </a>
+      <a href="tel:3127145694" class="btn-secondary">
+        📞 Call Us Now
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Roofs Completed</span></div>
+      <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Years Experience</span></div>
+      <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Licensed & Insured</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TRUST BAR ── -->
+<div class="trust-bar">
+  <div class="trust-item"><span class="trust-icon">✅</span> Licensed & Insured</div>
+  <div class="trust-item"><span class="trust-icon">🔒</span> No Obligation Estimate</div>
+  <div class="trust-item"><span class="trust-icon">⚡</span> Same-Day Response</div>
+  <div class="trust-item"><span class="trust-icon">💰</span> Upfront Pricing — No Surprises</div>
+  <div class="trust-item"><span class="trust-icon">🌩️</span> Storm Damage Specialists</div>
+</div>
+
+<!-- ── CALCULATOR ── -->
+<section id="calculator">
+  <div class="calc-wrapper">
+    <div class="calc-header">
+      <p class="section-label">Free Instant Tool</p>
+      <h2 class="section-title">Roofing Price Calculator</h2>
+      <p class="section-sub">Answer 4 quick questions and get a real estimate — no email required until you want us to contact you.</p>
+    </div>
+
+    <div class="calc-card">
+      <!-- Progress -->
+      <div class="calc-progress">
+        <div class="calc-step-indicator">
+          <div class="step-dot active" id="dot1">1</div>
+          <div class="step-line" id="line1"></div>
+          <div class="step-dot" id="dot2">2</div>
+          <div class="step-line" id="line2"></div>
+          <div class="step-dot" id="dot3">3</div>
+          <div class="step-line" id="line3"></div>
+          <div class="step-dot" id="dot4">4</div>
+        </div>
+        <div class="step-label" id="stepLabel"><span>Step 1 of 4</span> — Project Type</div>
+      </div>
+
+      <!-- STEP 1: Project Type -->
+      <div class="calc-body">
+        <div class="calc-step active" id="step1">
+          <h3>What type of project is this?</h3>
+          <p class="step-desc">Choose whether you need a full replacement or a targeted repair.</p>
+          <div class="type-grid">
+            <label class="type-card" id="card-install" onclick="selectType('install')">
+              <input type="radio" name="projectType" value="install" />
+              <span class="type-icon">🏠</span>
+              <h4>New Installation / Full Replacement</h4>
+              <p>Complete tear-off and replacement of your existing roof</p>
+            </label>
+            <label class="type-card" id="card-repair" onclick="selectType('repair')">
+              <input type="radio" name="projectType" value="repair" />
+              <span class="type-icon">🔧</span>
+              <h4>Roof Repair</h4>
+              <p>Fix leaks, missing shingles, storm damage, or isolated areas</p>
+            </label>
+          </div>
+          <div class="calc-nav">
+            <div></div>
+            <button class="btn-next" id="next1" disabled onclick="goToStep(2)">Continue →</button>
+          </div>
+        </div>
+
+        <!-- STEP 2: Roof Details -->
+        <div class="calc-step" id="step2">
+          <!-- INSTALLATION sub-view -->
+          <div id="install-details">
+            <h3>Tell us about your roof</h3>
+            <p class="step-desc">We use these details to calculate your accurate estimate.</p>
+
+            <div class="form-group">
+              <label>Approximate Roof Size <span>(square feet — not sure? use our guide below)</span></label>
+              <div class="input-icon-wrap">
+                <span class="input-icon">📐</span>
+                <input type="number" class="form-control" id="sqft" placeholder="e.g. 1800" min="200" max="10000" oninput="updateEstimate()" />
+              </div>
+              <p style="font-size:.78rem;color:var(--muted);margin-top:6px">💡 Tip: Average Texas home is 1,500–2,500 sq ft. Your roof area is roughly your home's sq footage × 1.15 for typical pitch.</p>
+            </div>
+
+            <div class="form-group">
+              <label>Roof Pitch (Steepness)</label>
+              <div class="pitch-grid">
+                <label class="pitch-card" id="pc-low" onclick="selectPitch('low')">
+                  <input type="radio" name="pitch" value="low" />
+                  <svg class="pitch-svg" width="56" height="32" viewBox="0 0 56 32"><polyline points="0,28 28,18 56,28" fill="none" stroke="#f97316" stroke-width="3" stroke-linecap="round"/></svg>
+                  <h5>Low Pitch</h5>
+                  <small>Under 4/12</small>
+                </label>
+                <label class="pitch-card selected" id="pc-med" onclick="selectPitch('medium')">
+                  <input type="radio" name="pitch" value="medium" checked />
+                  <svg class="pitch-svg" width="56" height="40" viewBox="0 0 56 40"><polyline points="0,36 28,8 56,36" fill="none" stroke="#f97316" stroke-width="3" stroke-linecap="round"/></svg>
+                  <h5>Medium Pitch</h5>
+                  <small>4/12 – 7/12</small>
+                </label>
+                <label class="pitch-card" id="pc-steep" onclick="selectPitch('steep')">
+                  <input type="radio" name="pitch" value="steep" />
+                  <svg class="pitch-svg" width="56" height="52" viewBox="0 0 56 52"><polyline points="0,48 28,4 56,48" fill="none" stroke="#f97316" stroke-width="3" stroke-linecap="round"/></svg>
+                  <h5>Steep Pitch</h5>
+                  <small>Over 7/12</small>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Roofing Material</label>
+              <div class="material-grid">
+                <label class="material-card" id="mat-3tab" onclick="selectMaterial('3tab')">
+                  <input type="radio" name="material" value="3tab" />
+                  <span class="material-icon">🔲</span>
+                  <h5>3-Tab Shingles</h5>
+                  <small>Budget-friendly, 20–25 yr warranty</small>
+                </label>
+                <label class="material-card selected" id="mat-arch" onclick="selectMaterial('arch')">
+                  <input type="radio" name="material" value="arch" checked />
+                  <span class="material-icon">🏗️</span>
+                  <h5>Architectural</h5>
+                  <small>Most popular, 30 yr warranty</small>
+                  <div><span class="material-badge badge-popular">Most Popular</span></div>
+                </label>
+                <label class="material-card" id="mat-prem" onclick="selectMaterial('premium')">
+                  <input type="radio" name="material" value="premium" />
+                  <span class="material-icon">⭐</span>
+                  <h5>Premium Designer</h5>
+                  <small>Top-tier look, 50 yr warranty</small>
+                  <div><span class="material-badge badge-premium">Premium</span></div>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Add-Ons <span>(optional)</span></label>
+              <div class="addons-grid">
+                <label class="addon-item" id="addon-underlayment" onclick="toggleAddon('underlayment', 0.50)">
+                  <input type="checkbox" />
+                  <div class="addon-check"></div>
+                  <div class="addon-info"><h5>Upgraded Synthetic Underlayment</h5><p>Better water resistance & longer life</p></div>
+                  <span class="addon-price">+$0.50/sq ft</span>
+                </label>
+                <label class="addon-item" id="addon-iceshield" onclick="toggleAddon('iceshield', 0.75)">
+                  <input type="checkbox" />
+                  <div class="addon-check"></div>
+                  <div class="addon-info"><h5>Ice & Water Shield</h5><p>Extra protection at eaves & valleys</p></div>
+                  <span class="addon-price">+$0.75/sq ft</span>
+                </label>
+                <label class="addon-item" id="addon-decking" onclick="toggleAddon('decking', 1.25)">
+                  <input type="checkbox" />
+                  <div class="addon-check"></div>
+                  <div class="addon-info"><h5>Roof Deck Replacement</h5><p>Replace damaged plywood sheathing</p></div>
+                  <span class="addon-price">+$1.25/sq ft</span>
+                </label>
+                <label class="addon-item" id="addon-gutters" onclick="toggleAddon('gutters', 'gutters')">
+                  <input type="checkbox" />
+                  <div class="addon-check"></div>
+                  <div class="addon-info"><h5>Gutter Installation</h5><p>6" K-style aluminum gutters included</p></div>
+                  <span class="addon-price">+$10/lin ft</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- REPAIR sub-view -->
+          <div id="repair-details" style="display:none">
+            <h3>Tell us about the damage</h3>
+            <p class="step-desc">This helps us estimate the scope of repairs needed.</p>
+
+            <div class="form-group">
+              <label>Damage Scope</label>
+              <div class="damage-grid">
+                <label class="damage-card" id="dmg-small" onclick="selectDamage('small')">
+                  <input type="radio" name="damage" value="small" />
+                  <span class="damage-icon">🔹</span>
+                  <h5>Minor</h5>
+                  <small>A few shingles, small leak, isolated spot (under 50 sq ft)</small>
+                </label>
+                <label class="damage-card" id="dmg-medium" onclick="selectDamage('medium')">
+                  <input type="radio" name="damage" value="medium" />
+                  <span class="damage-icon">🔶</span>
+                  <h5>Moderate</h5>
+                  <small>Multiple sections, storm damage (50–300 sq ft)</small>
+                </label>
+                <label class="damage-card" id="dmg-large" onclick="selectDamage('large')">
+                  <input type="radio" name="damage" value="large" />
+                  <span class="damage-icon">🔴</span>
+                  <h5>Extensive</h5>
+                  <small>Large areas, severe storm or hail damage (300+ sq ft)</small>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Type of Damage <span>(optional — helps us prepare)</span></label>
+              <select class="form-control" id="damageType">
+                <option value="">Select damage type…</option>
+                <option>Leak / Water Intrusion</option>
+                <option>Missing or Blown-Off Shingles</option>
+                <option>Hail Damage</option>
+                <option>Wind Damage</option>
+                <option>Flashing Issue</option>
+                <option>Sagging or Structural</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Live estimate bar -->
+          <div class="estimate-bar" id="estimateBar">
+            <div>
+              <div class="estimate-bar-label">Your Estimated Range</div>
+              <div class="estimate-bar-note">Updates automatically as you fill in details</div>
+            </div>
+            <div>
+              <div class="estimate-bar-price" id="liveEstimate">Enter details above</div>
+            </div>
+          </div>
+
+          <div class="calc-nav">
+            <button class="btn-back" onclick="goToStep(1)">← Back</button>
+            <button class="btn-next" id="next2" disabled onclick="goToStep(3)">Continue →</button>
+          </div>
+        </div>
+
+        <!-- STEP 3: Contact Info -->
+        <div class="calc-step" id="step3">
+          <div class="contact-step">
+            <h3>Where should we send your full estimate?</h3>
+            <p class="step-desc">Your estimate is ready — enter your info and we'll email it to you plus reach out to schedule.</p>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>First Name</label>
+                <input type="text" class="form-control" id="firstName" placeholder="John" oninput="checkStep3()" />
+              </div>
+              <div class="form-group">
+                <label>Last Name</label>
+                <input type="text" class="form-control" id="lastName" placeholder="Smith" oninput="checkStep3()" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <div class="input-icon-wrap">
+                <span class="input-icon">✉</span>
+                <input type="email" class="form-control" id="email" placeholder="john@example.com" oninput="checkStep3()" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Phone Number <span>(optional — for faster scheduling)</span></label>
+              <div class="input-icon-wrap">
+                <span class="input-icon">📞</span>
+                <input type="tel" class="form-control" id="phone" placeholder="(555) 000-0000" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Property Address / City <span>(optional)</span></label>
+              <input type="text" class="form-control" id="address" placeholder="Garland, TX" />
+            </div>
+            <p class="privacy-note">🔒 We never sell your info. No spam — just your estimate and a quick follow-up.</p>
+          </div>
+
+          <div class="calc-nav">
+            <button class="btn-back" onclick="goToStep(2)">← Back</button>
+            <button class="btn-next" id="next3" disabled onclick="submitCalc()">Get My Estimate 🎉</button>
+          </div>
+        </div>
+
+        <!-- STEP 4: Result -->
+        <div class="calc-step" id="step4">
+          <div class="result-step">
+            <div class="result-badge">✅ Estimate Ready!</div>
+            <h3 style="font-size:1.6rem; margin-bottom:8px;">Your Estimated Investment</h3>
+            <p class="step-desc" style="margin-bottom:0">Based on the details you provided. A final quote may vary after an on-site inspection.</p>
+
+            <div style="display:flex; justify-content:center;">
+              <div class="result-price-card">
+                <div class="result-price-label">Estimated Range</div>
+                <div class="result-price-range" id="resultPrice">—</div>
+                <div class="result-price-note">Final price confirmed after free inspection</div>
+              </div>
+            </div>
+
+            <div class="result-details" id="resultDetails"></div>
+
+            <p style="color:var(--muted);font-size:.88rem;margin-bottom:4px">We've sent your estimate to <strong id="resultEmail"></strong></p>
+            <p style="color:var(--muted);font-size:.88rem;margin-bottom:28px">A team member will reach out within <strong>24 hours</strong> to schedule your free inspection.</p>
+
+            <div class="result-ctas">
+              <a href="tel:3127145694" class="btn-call">📞 Call Now: (312) 714-5694</a>
+              <a href="#calculator" class="btn-primary" onclick="resetCalc(); return false;">🔄 New Estimate</a>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /calc-body -->
+    </div><!-- /calc-card -->
+  </div>
+</section>
+
+<!-- ── WHY US ── -->
+<section id="why">
+  <p class="section-label">Why Choose Us</p>
+  <h2 class="section-title">Roofing Done Right — Every Time</h2>
+  <p class="section-sub">We built Texas Roof Experts on a simple promise: do great work, be honest, and treat people right.</p>
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-icon">💰</div>
+      <h4>Upfront, Transparent Pricing</h4>
+      <p>No hidden fees or surprise add-ons. Your estimate is your price. We put it in writing before any work starts.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">🏅</div>
+      <h4>Licensed & Fully Insured</h4>
+      <p>Fully licensed Texas roofing contractor. Carrying liability and workers' comp insurance protects you throughout the project.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">⚡</div>
+      <h4>Fast, Efficient Installation</h4>
+      <p>Most roofs completed in 1–2 days. We respect your time and property — job sites are cleaned up completely on the same day.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">🛡️</div>
+      <h4>Workmanship Guarantee</h4>
+      <p>Every installation is backed by our workmanship warranty on top of manufacturer material warranties up to 50 years.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">🌩️</div>
+      <h4>Storm Damage Experts</h4>
+      <p>We work directly with insurance companies. We'll document the damage, file the claim, and complete the repairs with zero out-of-pocket costs in most cases.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">🏠</div>
+      <h4>Residential Focus Only</h4>
+      <p>We don't stretch ourselves thin on commercial jobs. Every resource is dedicated to homeowners — so your project gets our full attention.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── SERVICES ── -->
+<section id="services">
+  <p class="section-label">What We Do</p>
+  <h2 class="section-title">Roofing Services</h2>
+  <p class="section-sub">Expert roofing solutions for every need — from full replacements to emergency repairs.</p>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-img service-img-install">🏠</div>
+      <div class="service-body">
+        <h3>Roof Installation & Replacement</h3>
+        <p>Complete tear-off and new roof installation using premium materials. We handle everything from permits to final cleanup.</p>
+        <a href="#calculator" class="service-link">Get a quote →</a>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-img service-img-repair">🔧</div>
+      <div class="service-body">
+        <h3>Roof Repairs</h3>
+        <p>Leaks, missing shingles, flashing failures — we diagnose and fix the root cause, not just the surface symptom.</p>
+        <a href="#calculator" class="service-link">Get a quote →</a>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-img service-img-storm">🌩️</div>
+      <div class="service-body">
+        <h3>Storm Damage Restoration</h3>
+        <p>Hail and wind damage specialists. We document everything for your insurance claim and handle the entire process from start to finish.</p>
+        <a href="#calculator" class="service-link">Get a quote →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SERVICE AREAS ── -->
+<section id="areas">
+  <p class="section-label">Service Areas</p>
+  <h2 class="section-title">Serving All of DFW</h2>
+  <p class="section-sub">Based in Garland, TX — we serve homeowners throughout the Dallas–Fort Worth metroplex.</p>
+  <div class="areas-grid">
+    <span class="area-tag">Garland</span>
+    <span class="area-tag">Frisco</span>
+    <span class="area-tag">Allen</span>
+    <span class="area-tag">Rockwall</span>
+    <span class="area-tag">Plano</span>
+    <span class="area-tag">McKinney</span>
+    <span class="area-tag">University Park</span>
+    <span class="area-tag">Highland Park</span>
+    <span class="area-tag">Southlake</span>
+    <span class="area-tag">Colleyville</span>
+    <span class="area-tag">Coppell</span>
+    <span class="area-tag">Prosper</span>
+    <span class="area-tag">Flower Mound</span>
+    <span class="area-tag">Celina</span>
+    <span class="area-tag">Keller</span>
+    <span class="area-tag">Highland Village</span>
+    <span class="area-tag">Sunnyvale</span>
+    <span class="area-tag">Mesquite</span>
+    <span class="area-tag">Richardson</span>
+    <span class="area-tag">Rowlett</span>
+  </div>
+</section>
+
+<!-- ── FAQ ── -->
+<section id="faq">
+  <p class="section-label">Common Questions</p>
+  <h2 class="section-title">Frequently Asked Questions</h2>
+  <div class="faq-wrapper">
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">How accurate is the online calculator? <span class="faq-icon">+</span></div>
+      <div class="faq-answer">Our calculator provides a realistic ballpark range based on local DFW pricing, your roof size, pitch, and material choice. It's typically within 10–15% of the final quote. The final price is confirmed after a free, no-obligation on-site inspection where we assess existing conditions, decking, and detailed scope of work.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">How long does a full roof replacement take? <span class="faq-icon">+</span></div>
+      <div class="faq-answer">Most residential roofs are completed in a single day. Larger homes or complex rooflines may take 2 days. We'll give you an exact timeline during your free inspection. We work efficiently and clean up the job site completely before we leave.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">Do you work with homeowner's insurance? <span class="faq-icon">+</span></div>
+      <div class="faq-answer">Absolutely. We work directly with all major insurance carriers. We'll inspect your roof, document all storm and hail damage with photos, and help you file a proper claim. In most cases, insurance covers the full cost of replacement — you only pay your deductible.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">What areas do you serve? <span class="faq-icon">+</span></div>
+      <div class="faq-answer">We serve the greater Dallas–Fort Worth area including Garland, Frisco, Allen, Rockwall, Plano, McKinney, Southlake, Colleyville, Flower Mound, Prosper, Celina, and surrounding communities. Not sure if we cover your area? Just call us at (312) 714-5694.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">What brands of shingles do you install? <span class="faq-icon">+</span></div>
+      <div class="faq-answer">We're an authorized installer for GAF, Owens Corning, and CertainTeed — the three largest shingle manufacturers in the US. This gives us access to their full product lines and extended warranty programs that only certified contractors can offer.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">Is there a warranty on the work? <span class="faq-icon">+</span></div>
+      <div class="faq-answer">Yes — every installation includes our workmanship warranty plus the manufacturer's material warranty (up to 50 years depending on the product). Our workmanship warranty covers any installation-related issues. If something isn't right, we come back and fix it, period.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">How do I know if I need a repair or full replacement? <span class="faq-icon">+</span></div>
+      <div class="faq-answer">Generally, if your roof is under 15 years old and damage is isolated to a small section, a repair makes sense. If it's over 20 years old, has widespread granule loss, multiple leaks, or was hit by a major storm, full replacement is usually the smarter investment. Our free inspection will tell you exactly which option makes sense for your situation.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA BANNER ── -->
+<div class="cta-banner">
+  <h2>Ready for Your Free Estimate?</h2>
+  <p>No commitment. No pressure. Just an honest price from experienced Texas roofers.</p>
+  <div class="cta-banner-btns">
+    <a href="#calculator" class="btn-white">🧮 Use the Calculator</a>
+    <a href="tel:3127145694" class="btn-outline-white">📞 (312) 714-5694</a>
+  </div>
+</div>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#" class="nav-logo">Texas Roof <span style="color:var(--orange)">Experts</span></a>
+      <p>Licensed and insured roofing contractors serving the Dallas–Fort Worth metroplex. Honest pricing, quality workmanship, and real accountability.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a href="#services">Roof Installation</a>
+      <a href="#services">Roof Repair</a>
+      <a href="#services">Storm Damage</a>
+      <a href="#calculator">Get a Quote</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <a href="tel:3127145694">📞 (312) 714-5694</a>
+      <a href="#">📍 675 Town Square Blvd #200<br>Garland, TX 75040</a>
+      <a href="#">Mon–Fri: 8AM – 7PM</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Texas Roof Experts. All rights reserved.</p>
+    <p>Licensed & Insured · Garland, TX</p>
+  </div>
+</footer>
+
+<!-- ── STICKY PHONE (mobile) ── -->
+<a href="tel:3127145694" class="sticky-phone">📞 Tap to Call: (312) 714-5694</a>
+
+<!-- ── JAVASCRIPT ── -->
+<script>
+  // ─ State ─
+  const state = {
+    step: 1,
+    projectType: null,
+    sqft: 0,
+    pitch: 'medium',
+    material: 'arch',
+    addons: {},
+    damage: null,
+  };
+
+  // ─ Pricing tables ─
+  const MATERIAL_PRICES = { '3tab': 3.75, 'arch': 5.25, 'premium': 7.50 };
+  const PITCH_MULTIPLIERS = { 'low': 1.0, 'medium': 1.15, 'steep': 1.35 };
+  const REPAIR_PRICES = { 'small': [350, 650], 'medium': [750, 1600], 'large': [1600, 3800] };
+  const ADDON_LABELS = {
+    'underlayment': 'Synthetic Underlayment',
+    'iceshield': 'Ice & Water Shield',
+    'decking': 'Deck Replacement',
+    'gutters': 'Gutter Installation',
+  };
+
+  // ─ Nav ─
+  function toggleNav() {
+    document.getElementById('navLinks').classList.toggle('open');
+  }
+
+  // ─ Step management ─
+  function goToStep(n) {
+    document.getElementById('step' + state.step).classList.remove('active');
+    document.querySelectorAll('.step-dot').forEach((d, i) => {
+      if (i + 1 < n) { d.classList.remove('active'); d.classList.add('done'); d.textContent = '✓'; }
+      else if (i + 1 === n) { d.classList.add('active'); d.classList.remove('done'); d.textContent = i + 1; }
+      else { d.classList.remove('active', 'done'); d.textContent = i + 1; }
+    });
+    document.querySelectorAll('.step-line').forEach((l, i) => {
+      l.classList.toggle('done', i + 1 < n);
+    });
+    const labels = ['Project Type', 'Roof Details', 'Your Info', 'Your Estimate'];
+    document.getElementById('stepLabel').innerHTML = `<span>Step ${n} of 4</span> — ${labels[n-1]}`;
+    state.step = n;
+    document.getElementById('step' + n).classList.add('active');
+    document.getElementById('calculator').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  // ─ Step 1: project type ─
+  function selectType(type) {
+    state.projectType = type;
+    document.getElementById('card-install').classList.toggle('selected', type === 'install');
+    document.getElementById('card-repair').classList.toggle('selected', type === 'repair');
+    document.getElementById('next1').disabled = false;
+
+    document.getElementById('install-details').style.display = type === 'install' ? 'block' : 'none';
+    document.getElementById('repair-details').style.display = type === 'repair' ? 'block' : 'none';
+  }
+
+  // ─ Step 2: install details ─
+  function selectPitch(p) {
+    state.pitch = p;
+    ['low','medium','steep'].forEach(v => document.getElementById('pc-' + v).classList.toggle('selected', v === p));
+    updateEstimate();
+  }
+
+  function selectMaterial(m) {
+    state.material = m;
+    ['3tab','arch','prem'].forEach(v => {
+      const id = 'mat-' + v;
+      const key = v === 'prem' ? 'premium' : v;
+      document.getElementById(id).classList.toggle('selected', key === m);
+    });
+    updateEstimate();
+  }
+
+  function toggleAddon(id, pricePerSqft) {
+    const el = document.getElementById('addon-' + id);
+    const selected = !el.classList.contains('selected');
+    el.classList.toggle('selected', selected);
+    if (selected) state.addons[id] = pricePerSqft;
+    else delete state.addons[id];
+    updateEstimate();
+  }
+
+  function selectDamage(d) {
+    state.damage = d;
+    ['small','medium','large'].forEach(v => document.getElementById('dmg-' + v).classList.toggle('selected', v === d));
+    updateEstimate();
+    document.getElementById('next2').disabled = false;
+  }
+
+  function updateEstimate() {
+    const sqft = parseInt(document.getElementById('sqft').value) || 0;
+    state.sqft = sqft;
+
+    let low, high;
+
+    if (state.projectType === 'install') {
+      if (sqft < 100) {
+        document.getElementById('liveEstimate').textContent = 'Enter sq footage above';
+        document.getElementById('next2').disabled = true;
+        return;
+      }
+      const baseRate = MATERIAL_PRICES[state.material] || 5.25;
+      const pitchMult = PITCH_MULTIPLIERS[state.pitch] || 1.15;
+      let addonsPerSqft = 0;
+      let gutterFlat = 0;
+      Object.entries(state.addons).forEach(([k, v]) => {
+        if (v === 'gutters') gutterFlat = Math.round(sqft / 100) * 10 * 10; // rough estimate: perimeter
+        else addonsPerSqft += v;
+      });
+      const baseTotal = sqft * baseRate * pitchMult;
+      const addonTotal = sqft * addonsPerSqft + gutterFlat;
+      const variance = 0.10; // ±10%
+      low = Math.round((baseTotal + addonTotal) * (1 - variance) / 100) * 100;
+      high = Math.round((baseTotal + addonTotal) * (1 + variance) / 100) * 100;
+      document.getElementById('next2').disabled = false;
+    } else {
+      // repair
+      if (!state.damage) {
+        document.getElementById('liveEstimate').textContent = 'Select damage scope above';
+        return;
+      }
+      [low, high] = REPAIR_PRICES[state.damage];
+    }
+
+    document.getElementById('liveEstimate').textContent = `$${low.toLocaleString()} – $${high.toLocaleString()}`;
+    state._low = low; state._high = high;
+  }
+
+  // ─ Step 3: contact validation ─
+  function checkStep3() {
+    const fn = document.getElementById('firstName').value.trim();
+    const ln = document.getElementById('lastName').value.trim();
+    const em = document.getElementById('email').value.trim();
+    const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em);
+    document.getElementById('next3').disabled = !(fn && ln && emailOk);
+  }
+
+  // ─ Submit & show result ─
+  function submitCalc() {
+    const email = document.getElementById('email').value.trim();
+    const firstName = document.getElementById('firstName').value.trim();
+
+    // Build result details
+    const details = [];
+    if (state.projectType === 'install') {
+      const matLabels = { '3tab': '3-Tab Asphalt', 'arch': 'Architectural Shingles', 'premium': 'Premium Designer' };
+      const pitchLabels = { 'low': 'Low (< 4/12)', 'medium': 'Medium (4/12–7/12)', 'steep': 'Steep (> 7/12)' };
+      details.push(['Project', 'Full Replacement']);
+      details.push(['Roof Size', `${state.sqft.toLocaleString()} sq ft`]);
+      details.push(['Material', matLabels[state.material]]);
+      details.push(['Pitch', pitchLabels[state.pitch]]);
+      const addonNames = Object.keys(state.addons).map(k => ADDON_LABELS[k]).join(', ');
+      if (addonNames) details.push(['Add-Ons', addonNames]);
+    } else {
+      const dmgLabels = { 'small': 'Minor (< 50 sq ft)', 'medium': 'Moderate (50–300 sq ft)', 'large': 'Extensive (300+ sq ft)' };
+      details.push(['Project', 'Roof Repair']);
+      details.push(['Damage Scope', dmgLabels[state.damage]]);
+      const dmgType = document.getElementById('damageType')?.value;
+      if (dmgType) details.push(['Damage Type', dmgType]);
+    }
+
+    document.getElementById('resultPrice').innerHTML =
+      `<span>$${state._low.toLocaleString()}</span> – $${state._high.toLocaleString()}`;
+    document.getElementById('resultEmail').textContent = email;
+
+    const detailsHtml = details.map(([k, v]) =>
+      `<div class="result-detail-row"><span>${k}</span><span>${v}</span></div>`
+    ).join('');
+    document.getElementById('resultDetails').innerHTML = detailsHtml;
+
+    goToStep(4);
+  }
+
+  // ─ Reset ─
+  function resetCalc() {
+    state.step = 1; state.projectType = null; state.sqft = 0;
+    state.pitch = 'medium'; state.material = 'arch'; state.addons = {};
+    state.damage = null; state._low = 0; state._high = 0;
+
+    document.getElementById('sqft').value = '';
+    document.getElementById('firstName').value = '';
+    document.getElementById('lastName').value = '';
+    document.getElementById('email').value = '';
+    document.getElementById('phone').value = '';
+    document.getElementById('address').value = '';
+    document.getElementById('liveEstimate').textContent = 'Enter details above';
+
+    ['install','repair'].forEach(t => document.getElementById('card-' + t).classList.remove('selected'));
+    ['low','medium','steep'].forEach(p => { const el = document.getElementById('pc-' + p); if (el) el.classList.toggle('selected', p === 'medium'); });
+    ['3tab','arch','prem'].forEach(m => { const el = document.getElementById('mat-' + m); if (el) el.classList.toggle('selected', m === 'arch'); });
+    ['underlayment','iceshield','decking','gutters'].forEach(a => { const el = document.getElementById('addon-' + a); if (el) el.classList.remove('selected'); });
+    ['small','medium','large'].forEach(d => { const el = document.getElementById('dmg-' + d); if (el) el.classList.remove('selected'); });
+
+    document.getElementById('next1').disabled = true;
+    document.getElementById('next2').disabled = true;
+    document.getElementById('next3').disabled = true;
+    document.getElementById('install-details').style.display = 'block';
+    document.getElementById('repair-details').style.display = 'none';
+
+    // Reset step dots
+    document.querySelectorAll('.step-dot').forEach((d, i) => {
+      d.classList.remove('active', 'done'); d.textContent = i + 1;
+    });
+    document.querySelectorAll('.step-line').forEach(l => l.classList.remove('done'));
+    document.getElementById('step4').classList.remove('active');
+    document.getElementById('step1').classList.add('active');
+    document.getElementById('stepLabel').innerHTML = '<span>Step 1 of 4</span> — Project Type';
+
+    document.getElementById('calculator').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  // ─ FAQ ─
+  function toggleFaq(el) {
+    const item = el.parentElement;
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!wasOpen) item.classList.add('open');
+  }
+
+  // ─ Smooth scroll for anchor links ─
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
+      document.getElementById('navLinks').classList.remove('open');
+    });
+  });
+</script>
+</body>
+</html>
